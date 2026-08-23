@@ -1,5 +1,6 @@
 # Transformers-For-Stock-Price-Prediction
 This project experiments with the Autoformer by Wu et al. [[paper](https://arxiv.org/pdf/2106.13008)] and Google’s Time Series Foundation Model (TimesFM) [[paper](https://arxiv.org/pdf/2310.10688)] for stock price prediction. 
+
 The published paper can be found here: https://doi.org/10.59720/24-228
 
 ## Introduction
